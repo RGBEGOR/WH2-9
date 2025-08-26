@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Создание основ индустриального общества в странах Западной Европы</title>
+    <link rel="shortcut icon" href="img/ico.png" type="images/png">
+    <style>
+        :root{
+          --bg: #0f1b2b;        /* фон страницы */
+          --card: #13243a;      /* фон карточек/контейнера */
+          --text: #eaf0f8;      /* основной текст */
+          --muted: #b7c3d6;     /* подписи/вторичный текст */
+          --gold: #d4af37;      /* акцент */
+          --shadow: 0 8px 22px rgba(0,0,0,.35);
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('./img/BG.png') no-repeat center/cover fixed; /* как в первом шаблоне */
+            background-color: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            background-color: var(--bg);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(212,175,55,.35); /* лёгкий золотой акцент */
+        }
+
+        .btn{
+            padding: 10px 14px;
+            background-color: transparent;
+            border-radius: 6px;
+            border: 1px solid var(--gold);
+            color: var(--text);
+            cursor: pointer;
+            transition: .2s ease;
+            margin-left: 30px;
+        }
+        .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+
+        .word{ color: var(--gold); text-decoration: none; }
+        .tube{ width: 100%; }
+
+        header img {
+            width: 65px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .videos{ width: 100%; border-radius: 5px; }
+
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            animation: slideIn 1s ease-in-out;
+        }
+
+        p{ font-size: 18px; color: var(--text); }
+
+        h2 {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 25px;
+            position: relative;
+        }
+        /* тонкая золотая полоса под h2 — как в первом шаблоне */
+        h2::after{
+            content:"";
+            display:block;
+            height:3px;
+            width:84px;
+            margin-top:8px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            border-radius:999px;
+        }
+
+        ul { margin-left: 20px; font-size: 18px; color: var(--text); }
+        ul li { margin-bottom: 10px; }
+
+        .image-container { text-align: center; margin: 20px 0; }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 6px 16px rgba(0,0,0,.35);
+        }
+        .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+        .image-container .caption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+        .fade-in { animation: fadeIn 2s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideIn { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: var(--bg);
+            color: #fff;
+            margin-top: 20px;
+            border-top: 1px solid rgba(212,175,55,.35);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+        <h1>1.3.Создание основ индустриального общества в странах Западной Европы</h1>
+    </header>
+
+    <div class="container">
+<section>
+  <h2>Экономические изменения в Европе после Великих географических открытий</h2>
+  <p>После открытия Америки в Европу хлынул поток золота и серебра. Из-за большого количества драгоценных металлов монархи начали чеканить больше монет, чем было произведено товаров. Это привело к массовому росту цен — явлению, которое историки называют <strong>«революцией цен»</strong>.</p>
+  <p>Люди начали искать новые способы заработка. Всё больше семей отказывались от натурального хозяйства, переходя к производству товаров для продажи. Возникли товарные хозяйства, работающие специально для рынка.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K1.png" alt="Золото и серебро в Европе" title="Революция цен в XVI веке">
+    <div class="caption">Приток драгоценных металлов из Америки вызвал рост цен</div>
+  </div>
+</section>
+
+<section>
+  <h2>Формирование капиталистических отношений</h2>
+  <p>Развивались рынки, биржи и первые банки. Вместо редких ярмарок появились постоянные торговые площадки — <strong>биржи</strong>, где продавали не только товары, но и ценные бумаги. Одновременно возникли современные <strong>банки</strong>, впервые в Генуе и Нидерландах, где торговцы могли хранить деньги, брать кредиты или инвестировать в торговые предприятия.</p>
+  <p>Появились <strong>акционерные компании</strong>: люди вкладывали деньги в общее предприятие и получали прибыль согласно количеству купленных акций. Это уменьшало риски при дальних морских торговых экспедициях.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K2.png" alt="Биржа" title="Формирование финансовых институтов">
+    <div class="caption">Первые биржи и банки стали важными центрами экономической жизни</div>
+  </div>
+</section>
+
+<section>
+  <h2>Развитие производства и мануфактур</h2>
+  <p>С ростом конкуренции стало необходимо производить быстрее и дешевле. Это привело к внедрению новых технологий и переходу от индивидуального труда к <strong>мануфактуре</strong> — крупной мастерской, где труд разделён: один работник ткёт, другой красит, третий режет ткань.</p>
+  <p>Так появились первые промышленные предприятия. Их владельцы получали прибыль, а рабочие — заработную плату. Это стало началом формирования капиталистической экономики и новой социальной структуры.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K3.png" alt="Мануфактура" title="Первые промышленные производства">
+    <div class="caption">Мануфактуры — переход от ремесла к промышленности</div>
+  </div>
+</section>
+
+<section>
+  <h2>Появление новых социальных классов</h2>
+  <p>В результате экономических изменений появились два новых класса:</p>
+  <ul>
+    <li><strong>Капиталисты (буржуа)</strong> — владельцы предприятий и капитала</li>
+    <li><strong>Пролетариат</strong> — наёмные рабочие, не имеющие собственности, кроме своей рабочей силы</li>
+  </ul>
+  <p>Также возник <strong>новый тип человека — предприниматель</strong>. Это активный и целеустремлённый человек, готовый рисковать ради прибыли. Многие из них выходили из ремесленников, крестьян или купцов. Те, кто разбогател, стремились походить на знать: строили роскошные дома, вступали в родственные связи с аристократией и получали титулы. Их называли <strong>«новыми дворянами»</strong>.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K4.png" alt="Буржуа и пролетариат" title="Новые социальные классы">
+    <div class="caption">Становление буржуазии и рабочего класса</div>
+  </div>
+</section>
+
+<section>
+  <h2>Города нового времени</h2>
+  <p>С открытием морских путей в Америку и Индию изменились торговые маршруты, а вместе с ними — и значимость городов. Расцвели припортовые города, такие как:</p>
+  <ul>
+    <li>📍 Лиссабон и Севилья — первые крупные порты Нового времени</li>
+    <li>📍 Антверпен — важнейший торговый центр XVI века</li>
+    <li>📍 Лондон — стал главным городом европейской торговли к XVII веку</li>
+    <li>📍 Париж — сохранял политическое значение как столица Франции</li>
+  </ul>
+  <p>В новых городах появлялись многоэтажные дома, порты, торговые ряды, парки. Жизнь становилась более организованной, санитарные условия улучшались, население росло.</p>
+
+  <div class="image-container fade-in">
+    <img src="./img/K5.png" alt="Лондон XVII века" title="Рост европейских городов">
+    <div class="caption">Лондон — символ экономического роста Англии</div>
+  </div>
+</section>
+
+<section>
+  <h2>Итоги: индустриальное общество</h2>
+  <p>В результате всех изменений в Западной Европе сформировалась новая модель общества:</p>
+  <ul>
+    <li>🔸 Экономика — товарно-денежная, основанная на рынке и капитале</li>
+    <li>🔸 Общество — классовое (буржуа ↔ пролетариат)</li>
+    <li>🔸 Основные ценности — свобода, труд, равенство возможностей</li>
+    <li>🔸 Появились основы будущей индустриальной цивилизации</li>
+  </ul>
+</section>
+    </div>
+
+    <footer>
+        &copy; 2025-2026 Блочный проект GPT/Leader Создание основ индустриального общества в странах Западной Европы
+    </footer>
+</body>
+</html>
